@@ -1,0 +1,17 @@
+streamlit==1.31.0
+pandas==2.2.0
+numpy==1.26.3
+scikit-learn==1.4.0
+matplotlib==3.8.2
+seaborn==0.13.1
+plotly==5.18.0
+folium==0.15.1
+streamlit-folium==0.18.0
+geopy==2.4.1
+requests==2.31.0
+Pillow==10.2.0
+python-dotenv==1.0.1
+fpdf==1.7.2
+openai==1.10.0
+langchain==0.1.5
+langchain-openai==0.0.5
